@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # DeMIC
 
 DeMIC is a cleaned open-source implementation of **Decentralized Meta In-Context Learning with Refiner-Guided Adaptation**. It trains LoRA adapters for decoder-only language models in a decentralized multi-client setting. Each client trains on ICL-formatted tasks, then exchanges adapter parameters with neighbors through a dynamic topology.
