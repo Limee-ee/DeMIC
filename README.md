@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DeMIC
 
 DeMIC is a cleaned open-source implementation of **Decentralized Meta In-Context Learning with Refiner-Guided Adaptation**. It trains LoRA adapters for decoder-only language models in a decentralized multi-client setting. Each client trains on ICL-formatted tasks, then exchanges adapter parameters with neighbors through a dynamic topology.
@@ -116,3 +117,6 @@ python scripts/evaluate_lora.py \
 - The default LoRA setup uses `q_proj` and `v_proj`, rank 16, alpha 32, and dropout 0.1.
 - Large-model training is GPU intensive; the scripts are designed for local model checkpoints and local dataset files.
 - `--device auto` uses CUDA when available and CPU otherwise. Large models should be run on GPU.
+=======
+# DeMIC
+>>>>>>> a4203932a09f77ed837d09556d407e82fa6b1b4a
